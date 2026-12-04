@@ -19,10 +19,11 @@ Suggestions are welcome. Open an issue or a pull request with the link and one l
 ## Domains and subdomains
 
 - [crt.sh](https://crt.sh) - search Certificate Transparency logs for certificates issued to your domain.
-- [subfinder](https://github.com/projectdiscovery/subfinder) - passive subdomain discovery.
-- [OWASP Amass](https://github.com/OWASP/Amass) - attack surface mapping and external asset discovery.
-- [theHarvester](https://github.com/laramies/theHarvester) - collect names, emails and hosts from public sources.
 - [DNSViz](https://dnsviz.net) - visualise DNS and DNSSEC problems.
+- [OWASP Amass](https://github.com/OWASP/Amass) - attack surface mapping and external asset discovery.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - self-hosted monitoring for owned domains, including DNS, RDAP registration, TLS and website availability checks.
+- [subfinder](https://github.com/projectdiscovery/subfinder) - passive subdomain discovery.
+- [theHarvester](https://github.com/laramies/theHarvester) - collect names, emails and hosts from public sources.
 
 ## TLS and certificates
 
